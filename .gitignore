@@ -1,0 +1,16 @@
+# C build outputs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Local binaries
+/granula
+/test_runner
+
+# Editor/OS noise
+.DS_Store
+*.swp
+*~
